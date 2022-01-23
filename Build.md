@@ -10,13 +10,21 @@ On a fresh Debian installation :
 $ sudo apt install build-essential bison flex libfl-dev
 ```
 
+## Build procedure
+
+```
+$ make
+
+```
+
 ## Alternative build procedures
 
 ### Docker
 
-The `nasqueron/dev-workspace-go` image can build lexx software.
+If you don't want to install build dependencies on your machine, but have Docker at your disposal,
+the `nasqueron/dev-workspace-go` image can build Lex software.
 
-It's available at https://github.com/nasqueron/docker-dev-workspace.
+It's available at https://github.com/nasqueron/docker-dev-workspace. You can grab there support/workspace.sh there to have a convenient `workspace` command to run a temporary container with current directory attached as volume.
 
 ```
 $ workspace
