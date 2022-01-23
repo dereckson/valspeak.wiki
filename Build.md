@@ -14,8 +14,11 @@ $ sudo apt install build-essential bison flex libfl-dev
 
 ```
 $ make
-
+lex valspeak.l
+cc -O lex.yy.c -ll -o valspeak
 ```
+
+It's then ready and available to test it running `./valspeak`.
 
 ## Alternative build procedures
 
